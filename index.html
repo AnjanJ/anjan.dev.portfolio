@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Anjan Jagirdar - Product-minded Senior Software Engineer with 10+ years in Ruby on Rails. Builder of open-source tools with 64,000+ downloads. Open to new opportunities.">
+    <meta name="description" content="Anjan Jagirdar - Product-minded Senior Software Engineer with 10+ years in Ruby on Rails. Builder of open-source tools with 67,000+ downloads. Open to new opportunities.">
     <meta name="keywords" content="Rails Developer, Ruby on Rails, React, TypeScript, Full Stack Developer, Software Engineer, Anjan Jagirdar, Claude Code, AI-Assisted Development, ShipKit, Developer Tools">
     <meta name="author" content="Anjan Jagirdar">
 
@@ -88,10 +88,9 @@
         "PostgreSQL",
         "Claude Code",
         "AI-Assisted Development",
-        "CQRS Architecture",
         "Software Engineering"
       ],
-      "description": "Product-minded Senior Software Engineer with 10+ years in Ruby on Rails. Builder of open-source developer tools with 64,000+ downloads.",
+      "description": "Product-minded Senior Software Engineer with 10+ years in Ruby on Rails. Builder of open-source developer tools with 67,000+ downloads.",
       "email": "hey@anjan.dev"
     }
     </script>
@@ -228,8 +227,8 @@
                             the support team squint at a massive data table with endless horizontal scrolling, struggling to track
                             which row they were reading. I added alternating row colors. Simple fix, big difference in their daily
                             workflow. I also noticed QA spent hours triggering full user flows just to test email templates, so I
-                            built a terminal tool that let them preview any template by number instantly. At <strong>Tech9</strong>, I built LTI integrations for Canvas LMS,
-                            where identifying the right problems to fix first helped reduce the support ticket backlog by 75%.
+                            built a terminal tool that let them preview any template by number instantly. At <strong>Tech9</strong>, I built LTI apps for Canvas LMS end to end,
+                            and Instructure's engineering manager credited me as instrumental in reducing the support ticket backlog by 75%.
                         </p>
                     </div>
 
@@ -238,23 +237,20 @@
                         <p>
                             I believe developers should <strong>own their tools, not rent them</strong>. I kept hitting
                             free-tier limits on error monitoring SaaS, watching the pricing jump the moment an app got real traffic.
-                            Then it hit me: why does a Rails app need a third party to tell it about its own errors? A gem living
-                            inside the app can go deeper: detecting silently rescued exceptions, capturing instance variables,
-                            snapshotting GC stats, YJIT metrics, and connection pool health at the moment of failure. So I built
-                            <a href="https://rails-error-dashboard.anjan.dev" target="_blank" class="inline-link">Rails Error Dashboard</a>.
-                            64,000+ downloads and 106 releases later, each feature exists because a real user needed it, not because
-                            a roadmap said so.
+                            Then it hit me: why does a Rails app need a third party to tell it about its own errors? So I built
+                            <a href="https://rails-error-dashboard.anjan.dev" target="_blank" class="inline-link">Rails Error Dashboard</a>,
+                            which keeps errors in the app's own database, and grew it past the stack trace with opt-in extras: detecting silently rescued exceptions, capturing local and instance variables, and snapshotting GC, YJIT and connection pool state with each error.
+                            67,000+ downloads and 107 releases later, much of it has been shaped by issues and requests from the people using it.
                         </p>
                         <p>
-                            I applied the same thinking to <a href="https://github.com/AnjanJ/bodhikit" target="_blank" class="inline-link"><strong>BodhiKit</strong></a>, a coding tutor plugin. Most AI tools hand you
-                            the answer, which feels productive but builds no lasting skill. I studied the research (Bloom, Vygotsky,
-                            Oakley, Ericsson) and designed a system that makes learners write code while the AI asks the right
-                            questions. Spaced repetition keeps concepts from fading, adaptive difficulty keeps challenge in the
-                            sweet spot, and the learner actually retains what they practiced.
-                            <a href="https://github.com/AnjanJ/shipkit" target="_blank" class="inline-link"><strong>ShipKit</strong></a> came from seeing that most Claude Code starter kits were over-engineered.
-                            I studied what actually works (ETH Zurich research on context files, Arize's rule optimization study)
-                            and built something minimal: zero-config stack detection for 10 stacks and a context audit skill
-                            that shows you exactly what is eating your context window so you can keep it lean.
+                            I applied the same thinking to <a href="https://github.com/AnjanJ/bodhikit" target="_blank" class="inline-link"><strong>BodhiKit</strong></a>, a tutor plugin for Claude Code, Codex and ChatGPT. Most AI tools hand you
+                            the answer, which feels productive but builds no lasting skill. BodhiKit asks instead, so learners write
+                            the code themselves, with spaced-repetition reviews and Feynman explain-backs drawn from learning research.
+                            Its grading is held to fixed bands by 67 headless LLM evals, and every progress write goes through a
+                            deterministic Python engine rather than the model.
+                            <a href="https://github.com/AnjanJ/shipkit" target="_blank" class="inline-link"><strong>ShipKit</strong></a> gives a solo engineer the checks a team would give: specs with numbered
+                            requirements, decision records, and a ship gate whose reviewer agent sees only the spec and the base commit.
+                            Its always-on rules stay under 3,000 bytes, and evals test each rule with and without it.
                             <a href="https://github.com/AnjanJ/zs" target="_blank" class="inline-link"><strong>zs</strong></a> saves 15 minutes of Zed editor configuration per project with a single command.
                             <a href="https://github.com/AnjanJ/dotfiles" target="_blank" class="inline-link"><strong>Dotfiles</strong></a> turns a full-day Mac setup into a one-command experience.
                             Small tools, but each one removes real friction from a developer's day.
@@ -304,6 +300,31 @@
         <div class="container">
             <h2 class="section-title">Professional Experience</h2>
             <div class="timeline">
+                <!-- Independent (June 2026 onward) -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="timeline-title">Independent Software Engineer</h3>
+                            <span class="timeline-company">Open source and LLM projects</span>
+                            <span class="timeline-period">June 2026 - Present</span>
+                        </div>
+                        <p class="timeline-description">
+                            Identified a gap in Rails error monitoring: small teams were paying monthly for a SaaS tool just to
+                            see their own errors. Built <strong>Rails Error Dashboard</strong> (67,000+ downloads,
+                            107 releases). Saw that AI coding tools were writing code for learners instead of teaching them, so I
+                            built <strong>BodhiKit</strong>, a tutor that teaches by asking. Built <strong>ShipKit</strong> to give a solo
+                            engineer the specs, decision records and review gate a team would give. Maintains a <strong>dotfiles</strong> system that turns a full-day Mac setup into
+                            a one-command experience.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">Open Source</span>
+                            <span class="tag">AI-Assisted Development</span>
+                            <span class="tag">Claude Code</span>
+                            <span class="tag">Developer Tools</span>
+                        </div>
+                    </div>
+                </div>
                 <!-- Tech9 -->
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
@@ -316,8 +337,9 @@
                         <p class="timeline-description">
                             Built and maintained Rails/React LTI (Learning Tools Interoperability) integrations for Canvas LMS.
                             Developed customized solutions that extend Canvas functionality for educational institutions.
-                            Upgraded multiple LTI integrations from Rails 5 through Rails 7. Helped reduce the support ticket
-                            backlog by 75% through improved integration reliability and proactive monitoring.
+                            Kept legacy LTI apps deploying on Heroku as it retired old stacks, upgrading them from Rails 5 to 7
+                            and moving a few into Docker containers. Credited by Instructure's engineering manager as
+                            instrumental in reducing the support ticket backlog by 75%.
                         </p>
                         <div class="timeline-tags">
                             <span class="tag">Ruby on Rails</span>
@@ -329,17 +351,39 @@
                     </div>
                 </div>
 
+                <!-- Builder.ai -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="timeline-title">Senior Software Engineer</h3>
+                            <span class="timeline-company">Builder.ai</span>
+                            <span class="timeline-period">Oct 2022 - Aug 2023</span>
+                        </div>
+                        <p class="timeline-description">
+                            Led a zero-downtime upgrade of a large Rails monolith from Rails 5 to Rails 6.
+                            Optimized RSpec test suites with parallel test execution in CI and locally, significantly reducing build times.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">Ruby on Rails</span>
+                            <span class="tag">Rails Upgrades</span>
+                            <span class="tag">RSpec</span>
+                            <span class="tag">CI</span>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Ajackus -->
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3 class="timeline-title">Team Lead</h3>
+                            <h3 class="timeline-title">Tech Lead</h3>
                             <span class="timeline-company">Ajackus (Contractor for VTS)</span>
-                            <span class="timeline-period">2020 - 2022</span>
+                            <span class="timeline-period">Jul 2020 - Oct 2022</span>
                         </div>
                         <p class="timeline-description">
-                            Promoted to Team Lead while working on VTS, a $1B+ commercial real estate platform managing 12B+ sq ft globally.
+                            Promoted to Tech Lead while working on VTS, a $1B+ commercial real estate platform managing 12B+ sq ft globally.
                             Key contributor to French Canadian internationalization of the entire Rails monolith: extracting hardcoded strings into YAML locale
                             files, configuring i18n fallback chains, per-request locale switching, and database-level content translations.
                             This expanded VTS into the Canadian market. Built an Excel importer tool that automated client onboarding.
@@ -361,7 +405,7 @@
                         <div class="timeline-header">
                             <h3 class="timeline-title">Software Engineer</h3>
                             <span class="timeline-company">Zeidler Legal Services</span>
-                            <span class="timeline-period">Previous Role</span>
+                            <span class="timeline-period">Jul 2018 - Jan 2020</span>
                         </div>
                         <p class="timeline-description">
                             Implemented a robust risk assessment module for fund pricing, calculating risk levels based on daily fluctuating
@@ -384,7 +428,7 @@
                         <div class="timeline-header">
                             <h3 class="timeline-title">Software Engineer</h3>
                             <span class="timeline-company">EdCast</span>
-                            <span class="timeline-period">Previous Role</span>
+                            <span class="timeline-period">Mar 2016 - Jun 2018</span>
                         </div>
                         <p class="timeline-description">
                             Worked on EdTech platform features including automated SCORM cloud integration for course metrics.
@@ -402,32 +446,6 @@
                     </div>
                 </div>
 
-                <!-- Personal Projects -->
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3 class="timeline-title">Founder & Developer</h3>
-                            <span class="timeline-company">Independent Projects</span>
-                            <span class="timeline-period">Ongoing</span>
-                        </div>
-                        <p class="timeline-description">
-                            Identified a gap in Rails error monitoring: developers were paying for SaaS tools that could not
-                            match what an in-process gem could do. Built <strong>Rails Error Dashboard</strong> (64,000+ downloads,
-                            106 releases). Saw that AI coding tools were writing code for learners instead of teaching them, so I
-                            researched learning science and built <strong>BodhiKit</strong>, a tutor that adapts to each learner's level.
-                            Built <strong>ShipKit</strong> to eliminate the configuration overhead that kept developers from getting
-                            value out of AI tools. Maintains a <strong>dotfiles</strong> system that turns a full-day Mac setup into
-                            a one-command experience.
-                        </p>
-                        <div class="timeline-tags">
-                            <span class="tag">Open Source</span>
-                            <span class="tag">AI-Assisted Development</span>
-                            <span class="tag">Claude Code</span>
-                            <span class="tag">Developer Tools</span>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
@@ -445,25 +463,23 @@
                     </div>
 
                     <p class="project-description">
-                        Why should a Rails app depend on a third party to understand its own errors? A gem running inside
-                        the app can go deeper: detecting silently rescued exceptions no other tool catches, capturing instance
-                        variables, snapshotting runtime health at the moment of failure. Free forever, self-hosted, no free-tier
-                        limits. 64,000+ downloads across 106 releases, shaped by community feedback.
+                        Why should a Rails app depend on a third party to understand its own errors? This gem keeps them in
+                        the app's own database, and nothing leaves unless you turn on an integration. You can also switch on detection of silently rescued exceptions, capture of local and instance variables, and a runtime health snapshot with each error. Free
+                        forever, self-hosted, no free-tier limits. 67,000+ downloads across 107 releases, shaped by community feedback.
                     </p>
                     <div class="project-features">
                         <div class="feature-item">✓ TracePoint-based local &amp; instance variable capture at crash site</div>
-                        <div class="feature-item">✓ Swallowed exception detection (silently rescued errors no other tool catches)</div>
+                        <div class="feature-item">✓ Swallowed exception detection: flags code that rescues an exception nearly every time it's raised (opt-in)</div>
                         <div class="feature-item">✓ GitHub/GitLab/Codeberg issue tracking with lifecycle sync</div>
-                        <div class="feature-item">✓ Fuzzy error matching, cascade detection, and user impact scoring</div>
+                        <div class="feature-item">✓ Fuzzy error matching and user impact scoring</div>
                         <div class="feature-item">✓ Copy for LLM: one-click error context export for AI debugging</div>
-                        <div class="feature-item">✓ Release tracking with stability indicators and regression detection</div>
+                        <div class="feature-item">✓ Release tracking: errors new in each release, stability indicators, and releases with twice the usual error count flagged</div>
                         <div class="feature-item">✓ Multi-channel notifications (Slack, Discord, PagerDuty, Email, Webhooks)</div>
-                        <div class="feature-item">✓ System health snapshot at crash time: GC state, YJIT stats, memory, DB pool, file descriptors, TCP connections (sub-ms, zero overhead when off)</div>
+                        <div class="feature-item">✓ System health snapshot with each captured error: GC state, YJIT stats, memory, DB pool, file descriptors, TCP connections (opt-in, held under 1.5 ms by a CI benchmark)</div>
                     </div>
                     <div class="project-tech">
                         <span class="tech-tag">Ruby on Rails</span>
                         <span class="tech-tag">PostgreSQL</span>
-                        <span class="tech-tag">CQRS</span>
                         <span class="tech-tag">TracePoint</span>
                         <span class="tech-tag">Turbo</span>
                         <span class="tech-tag">RSpec</span>
@@ -512,6 +528,64 @@
                     </div>
                 </div>
 
+                <!-- ZeroCourse -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">ZeroCourse</h3>
+                        <span class="project-status status-beta">Free Beta</span>
+                    </div>
+                    <p class="project-description">
+                        A learning platform for engineers: structured courses where you build real systems from scratch
+                        (databases, compilers, operating systems, neural networks), plus self-directed tracks on any topic.
+                        Bodhi, the AI tutor I built on RubyLLM, asks questions instead of giving answers, calls 26 of the
+                        app's own tools, and fails over across nine model providers.
+                    </p>
+                    <div class="project-features">
+                        <div class="feature-item">✓ Project repos on your own GitHub, with CI results and AI code review</div>
+                        <div class="feature-item">✓ Bodhi AI tutor — asks questions instead of giving answers</div>
+                        <div class="feature-item">✓ Leitner spaced review, a Bloom ratchet and a Feynman gate, enforced in code</div>
+                        <div class="feature-item">✓ Eval harness: scripted learners against a live model check how Bodhi grades</div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Rails 8</span>
+                        <span class="tech-tag">Hotwire</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">EdTech</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://zerocourse.dev" target="_blank" class="project-link">Visit ZeroCourse</a>
+                    </div>
+                </div>
+
+                <!-- Humrah -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Humrah</h3>
+                        <span class="project-status status-beta">Coming Soon</span>
+                    </div>
+                    <p class="project-description">
+                        A reading companion that answers questions about a book without spoiling it. Ask about a
+                        character or a term, and the answer comes only from the pages you've already read.
+                    </p>
+                    <div class="project-features">
+                        <div class="feature-item">✓ Retrieval over pgvector that only searches the part of the book you've read</div>
+                        <div class="feature-item">✓ A 1,000-run randomized test and CI leak tests check nothing from further ahead reaches the model</div>
+                        <div class="feature-item">✓ A fast model answers first; for paid users, hedged answers are retried on a stronger one</div>
+                        <div class="feature-item">✓ Every answer logged with its prompt version, model and source passages</div>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Elixir</span>
+                        <span class="tech-tag">Phoenix</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">pgvector</span>
+                        <span class="tech-tag">Gemini</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://humrah.app" target="_blank" class="project-link">Visit Humrah</a>
+                    </div>
+                </div>
+
                 <!-- BodhiKit -->
                 <div class="project-card">
                     <div class="project-header">
@@ -520,20 +594,20 @@
                     </div>
                     <p class="project-description">
                         Most AI coding tools write code for you, which means you never actually learn. BodhiKit
-                        flips that: the learner writes code, the AI teaches. I studied the research (Bloom, Vygotsky,
-                        Oakley, Ericsson) before writing a single line, then designed every feature around proven
-                        learning science. It assesses your skill level, adapts to your pace, and tracks progress
-                        across sessions. No two learning journeys are the same.
+                        flips that: the learner writes the code, the AI teaches by asking. It assesses your level, plans the
+                        course, and tracks progress across sessions, with a deterministic Python engine writing every progress
+                        update and 67 headless LLM evals checking how it grades. Runs in Claude Code and Codex, and is
+                        published on ChatGPT.
                     </p>
                     <div class="project-features">
-                        <div class="feature-item">✓ 17 skills, 3 AI agents, 3 knowledge bases</div>
+                        <div class="feature-item">✓ 19 skills, 4 subagents, 19 knowledge bases</div>
                         <div class="feature-item">✓ Bloom's Taxonomy assessment with per-concept tracking</div>
                         <div class="feature-item">✓ Spaced repetition (Leitner box system) across sessions</div>
                         <div class="feature-item">✓ Feynman technique for deep conceptual understanding</div>
                         <div class="feature-item">✓ Cross-session progress persistence and streak tracking</div>
                         <div class="feature-item">✓ Adaptive exercises calibrated to learner's Zone of Proximal Development</div>
                         <div class="feature-item">✓ Works as standalone tutor or TA alongside books and courses</div>
-                        <div class="feature-item">✓ Built on research by Oakley, Bloom, Vygotsky, Ericsson, Dweck, Bjork</div>
+                        <div class="feature-item">✓ Informed by research from Bloom, Vygotsky, Ericsson and Bjork</div>
                     </div>
                     <div class="project-tech">
                         <span class="tech-tag">Claude Code</span>
@@ -561,21 +635,20 @@
                         <span class="project-status status-active">Active</span>
                     </div>
                     <p class="project-description">
-                        Most Claude Code starter kits are over-engineered. I studied what actually works (ETH Zurich
-                        research on context files, Arize's rule optimization study) and built something minimal.
-                        Drop it into any project, it auto-detects your stack, loads the right rules, and gives you
-                        15 purpose-built skills. Works out of the box for Rails, React, Python, Go, Elixir, and
-                        static sites.
+                        Two Claude Code plugins for spec-driven work: specs with numbered EARS requirements, decision
+                        records that say what would reverse them, and an eight-check ship gate whose reviewer agent sees
+                        only the spec and the base commit. One setup command detects your stack (Rails, React, Python,
+                        Go, Elixir or static) and installs its rules.
                     </p>
                     <div class="project-features">
-                        <div class="feature-item">✓ 15 specialized skills (QA, code review, onboarding, testing)</div>
-                        <div class="feature-item">✓ 6 stack-specific rulesets for Rails, React, Python, Go, Elixir</div>
-                        <div class="feature-item">✓ Reversible setup with timestamped backups</div>
-                        <div class="feature-item">✓ Path-scoped rules that auto-load by file type</div>
-                        <div class="feature-item">✓ 2 diagnostic agents for test analysis and codebase exploration</div>
-                        <div class="feature-item">✓ Legacy audit, migration planning, and system documentation</div>
-                        <div class="feature-item">✓ Context audit: see what is eating your context window and keep it lean</div>
-                        <div class="feature-item">✓ Zero-config stack detection with optional deep setup</div>
+                        <div class="feature-item">✓ 17 skills and 5 agents across two plugins</div>
+                        <div class="feature-item">✓ Stack overlays for Rails, React, Python, Go, Elixir and static sites, plus Hotwire, LiveView, Oban and ML add-ons</div>
+                        <div class="feature-item">✓ Path-scoped rules that load by file type</div>
+                        <div class="feature-item">✓ Ship gate: spec check, tests, ticked tasks, an independent reviewer, migration rollback, decisions, clean tree</div>
+                        <div class="feature-item">✓ Research agents for one project or a whole portfolio, with file and line citations</div>
+                        <div class="feature-item">✓ Always-on rules held under 3,000 bytes, measured by evals with and without each rule</div>
+                        <div class="feature-item">✓ Context audit: /shipkit:setup audit shows what loads each session</div>
+                        <div class="feature-item">✓ Reversible setup: remove deletes only what it installed</div>
                     </div>
                     <div class="project-tech">
                         <span class="tech-tag">Claude Code</span>
@@ -602,16 +675,14 @@
                         <span class="project-status status-active">Active</span>
                     </div>
                     <p class="project-description">
-                        Setting up a new Mac for development takes most people a full day. This does it in minutes:
-                        one command installs 325 packages, themes 17 apps consistently, and separates work/personal
-                        identity. Fully idempotent, so running it twice changes nothing. Designed for the experience
+                        Setting up a new Mac for development takes most people a full day. This does it in one unattended run: one command installs 180+ packages and apps, themes 19 apps from one palette, and separates work/personal identity. Safe to re-run: a second run leaves every config unchanged (tested in CI). Designed for the experience
                         of "it just works."
                     </p>
                     <div class="project-features">
-                        <div class="feature-item">✓ 3 themes applied across 17 apps simultaneously</div>
+                        <div class="feature-item">✓ 5 themes, each applied across 19 apps from one colors.toml</div>
                         <div class="feature-item">✓ Work/personal identity split via git includeIf</div>
-                        <div class="feature-item">✓ 170+ tests with GitHub Actions CI</div>
-                        <div class="feature-item">✓ Health check and doctor commands for self-healing</div>
+                        <div class="feature-item">✓ 55 test suites in GitHub Actions CI</div>
+                        <div class="feature-item">✓ Health check and an auto-fix doctor command</div>
                     </div>
                     <div class="project-tech">
                         <span class="tech-tag">Bash</span>
@@ -678,13 +749,12 @@
                         designed around premium, jaw-dropping UI.
                     </p>
                     <div class="project-features">
-                        <div class="feature-item">✓ Track currency holdings across denominations</div>
+                        <div class="feature-item">✓ Per-currency travel wallets</div>
                         <div class="feature-item">✓ Trip budgets, spending tracking, and receipt capture</div>
-                        <div class="feature-item">✓ Offline-first with background sync</div>
+                        <div class="feature-item">✓ Offline-first: everything stays on the device</div>
                         <div class="feature-item">✓ Per-currency gradient themes and haptic feedback</div>
                     </div>
                     <div class="project-tech">
-                        <span class="tech-tag">Rails 8</span>
                         <span class="tech-tag">React Native</span>
                         <span class="tech-tag">Expo</span>
                         <span class="tech-tag">TypeScript</span>
@@ -699,15 +769,15 @@
                     </div>
                     <p class="project-description">
                         A work assistant for engineering teams. Engineers who see everything about their own work
-                        become naturally accountable. No standups, no surveillance dashboards, no micromanagement.
-                        Catches early signals of things at risk before they become project failures or unfair PIPs.
+                        become naturally accountable. No standup meetings, no surveillance dashboards, no micromanagement.
+                        Catches early signals of work at risk while it's still easy to fix.
                     </p>
                     <div class="project-features">
                         <div class="feature-item">✓ Morning briefing: priorities, open PRs, who's waiting, overdue items</div>
-                        <div class="feature-item">✓ AI coaching with contextual suggestions based on workload</div>
+                        <div class="feature-item">✓ Coaching tips based on workload (AI-written when enabled)</div>
                         <div class="feature-item">✓ Focus sessions that protect deep work and auto-pause for meetings</div>
                         <div class="feature-item">✓ Auto-generated 1:1 prep from actual work output</div>
-                        <div class="feature-item">✓ Managers see team health signals, not individual behavior</div>
+                        <div class="feature-item">✓ Risk signals reach managers anonymously</div>
                         <div class="feature-item">✓ Integrates with JIRA, Slack, GitHub, and calendar</div>
                     </div>
                     <div class="project-tech">
@@ -730,56 +800,23 @@
                     </div>
                 </div>
 
-                <!-- ZeroCourse -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3 class="project-title">ZeroCourse</h3>
-                        <span class="project-status status-active">Live</span>
-                    </div>
-                    <p class="project-description">
-                        An AI-first coding education platform based on scientific learning methods. 46 courses,
-                        96 hands-on projects, 434 lessons. Learn computer science by building real systems from
-                        scratch — databases, compilers, operating systems, neural networks — guided by Bodhi,
-                        an AI tutor powered by learning science.
-                    </p>
-                    <div class="project-features">
-                        <div class="feature-item">✓ 46 courses, 96 projects, 434 lessons across 4 years of CS</div>
-                        <div class="feature-item">✓ GitHub Classroom integration with real CI/CD workflows</div>
-                        <div class="feature-item">✓ Bodhi AI tutor — asks questions instead of giving answers</div>
-                        <div class="feature-item">✓ Spaced repetition (Leitner) + Bloom's Taxonomy tracking</div>
-                        <div class="feature-item">✓ 15 research-backed pedagogical methods, invisible to learners</div>
-                    </div>
-                    <div class="project-tech">
-                        <span class="tech-tag">Rails 8</span>
-                        <span class="tech-tag">Hotwire</span>
-                        <span class="tech-tag">PostgreSQL</span>
-                        <span class="tech-tag">AI</span>
-                        <span class="tech-tag">EdTech</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://zerocourse.dev" target="_blank" class="project-link">Visit ZeroCourse</a>
-                    </div>
-                </div>
-
                 <!-- Pi5 Infrastructure -->
                 <div class="project-card">
                     <div class="project-header">
-                        <h3 class="project-title">Raspberry Pi Production Stack</h3>
+                        <h3 class="project-title">Raspberry Pi Staging Server</h3>
                         <span class="project-status status-active">Active</span>
                     </div>
                     <p class="project-description">
-                        Production-ready staging environment on Raspberry Pi 5. Self-hosted infrastructure for testing and
-                        staging deployments before production. Cost: $0/month.
+                        Staging server for Audio Intelli on a Raspberry Pi 5: self-hosted infrastructure for testing deployments before production. About $4/month to run.
                     </p>
                     <div class="project-features">
-                        <div class="feature-item">✓ PostgreSQL database & Nginx reverse proxy</div>
+                        <div class="feature-item">✓ PostgreSQL 15, with the app served by Puma</div>
                         <div class="feature-item">✓ Cloudflare Tunnel (no port forwarding needed)</div>
                         <div class="feature-item">✓ Systemd service auto-start & management</div>
                     </div>
                     <div class="project-tech">
                         <span class="tech-tag">Raspberry Pi</span>
                         <span class="tech-tag">Infra</span>
-                        <span class="tech-tag">Nginx</span>
                         <span class="tech-tag">PostgreSQL</span>
                         <span class="tech-tag">Cloudflare</span>
                     </div>
@@ -859,7 +896,6 @@
                 <div class="skill-category">
                     <h3 class="skill-category-title">Architecture & Practices</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag skill-expert">CQRS Pattern <span class="sr-only">(Expert)</span></span>
                         <span class="skill-tag skill-expert">Service Objects <span class="sr-only">(Expert)</span></span>
                         <span class="skill-tag skill-expert">TDD / RSpec <span class="sr-only">(Expert)</span></span>
                         <span class="skill-tag skill-advanced">API Design <span class="sr-only">(Advanced)</span></span>
